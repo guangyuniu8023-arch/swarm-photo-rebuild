@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.mp4
+*.webm
+*.mov
+*.log
+/output/
+/out/
